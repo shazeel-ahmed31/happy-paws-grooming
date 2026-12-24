@@ -18,4 +18,3 @@
 - `src/components/Footer.tsx`: social links; replace the map box with your Google Maps embed iframe.
 - Real bookings: set `VITE_BOOKING_API_URL` (receives a JSON POST) in Vercel.
 - Photos load from Unsplash; check each one and swap in your own. A paw graphic shows if one fails.
-

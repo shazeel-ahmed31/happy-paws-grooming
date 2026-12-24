@@ -1,0 +1,12 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html{scroll-behavior:smooth} section{scroll-margin-top:5rem}
+body{@apply bg-cream text-forest font-sans antialiased}
+h1,h2,h3{@apply font-display font-extrabold tracking-tight}
+h2{@apply text-4xl md:text-6xl leading-none mb-8}
+@layer components{
+ .wrap{@apply max-w-6xl mx-auto px-5 py-20}
+ .btn{@apply inline-flex items-center gap-2 rounded-full px-6 py-3 font-bold bg-forest text-cream transition hover:-translate-y-1 hover:shadow-lg disabled:opacity-60}
+ .field{@apply w-full rounded-2xl border-2 border-forest/15 bg-white px-4 py-3 focus:border-forest focus:outline-none}
+}
+:focus-visible{outline:3px solid #d9764a;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
